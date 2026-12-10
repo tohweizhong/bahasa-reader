@@ -1,0 +1,10 @@
+Build an app that can help me improve on my Bahasa Indonesia learning and vocabulary.
+
+Here's what the app should do:
+- Retrieve news articles from the web, from established Indonesia news sources, such as https://www.cnnindonesia.com/, https://www.detik.com/, or https://www.kompas.id/.
+- In the UI, display the full article in its original language (Bahasa Indonesia) on the left, and the same article translated into English on the right.
+
+More specifications
+- For Indonesia new sources, the app is not restricted to those listed, but must be established sources.
+- Images are to be displayed within the articles as per the sources.
+- Deploy the app on localhost:8000
